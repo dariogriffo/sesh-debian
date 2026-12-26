@@ -1,0 +1,28 @@
+Package: sesh
+Version: sesh_VERSION-BUILD_VERSION~griffo
+Section: utils
+Priority: optional
+Architecture: SUPPORTED_ARCHITECTURES
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Homepage: https://github.com/joshmedeski/sesh
+Depends: tmux
+Suggests: fzf, zoxide, gum, git, wl-clipboard | xclip | xsel
+Description: smart tmux session manager
+ sesh creates, lists and switches between tmux sessions from one command.
+ Sessions come from the tmux server, from projects defined in
+ ~/.config/sesh/sesh.toml (with a start-up command or window layout each),
+ from tmuxinator, and from directories ranked by frecency, so "sesh connect
+ <dir>" opens a session named after the project or jumps to it if it is
+ already running.
+ .
+ It has a built-in interactive picker (sesh picker, handy in a tmux popup)
+ and also works with fzf, gum or television. It can clone a
+ repository straight into a session, turn git worktrees into sessions, and
+ import the zoxide database into its own frecency store; zoxide itself is
+ optional.
+ .
+ tmux is required and pulled in as a dependency; sesh also drives herdr and
+ Rex sessions when it runs inside them. Installs /usr/bin/sesh, a man page
+ and bash, zsh and fish completions. Updates come through apt:
+ sesh has no self-updater. Its --version output and picker may show a notice
+ when a newer release is out; set SESH_NO_UPDATE_NOTIFIER=1 to hide it.

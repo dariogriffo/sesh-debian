@@ -1,0 +1,19 @@
+sesh (FULL_VERSION) stable; urgency=low
+
+  ## v2.39.0 (2026-12-21)
+
+  - Built-in frecency: sesh ranks directories itself in
+    $XDG_DATA_HOME/sesh/frecency.txt and imports the zoxide database on
+    first run, so zoxide is no longer required.
+  - sesh scripts list/picker/run finds a session's just, make and
+    package.json scripts and runs them in a split or a new window.
+  - A [[source]] can set preview_command.
+  - Whole-word matches rank first in the picker.
+  - With several tmux clients attached, commands acting on the current
+    session now pick the right one.
+  - sesh worktree connect --clipboard reads the clipboard with wl-paste on
+    Wayland and xclip or xsel on X11.
+  - [tui] is now [picker]; existing [tui] tables still work.
+
+  The complete upstream changelog lives at
+  https://github.com/joshmedeski/sesh/releases

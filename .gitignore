@@ -1,0 +1,22 @@
+# .deb Packages
+*.deb
+
+# Source packages
+*.dsc
+*.orig.tar.gz
+*.debian.tar.xz
+
+# Downloaded / extracted upstream release artifacts
+sesh_Linux_*/
+sesh_Linux_*.tar.gz
+sesh_Linux_*.sha256
+checksums.txt
+sesh-[0-9]*/
+/completions/
+/usr/
+/DEBIAN/
+/t/
+.sesh_release_name
+
+.idea/*
+.DS_Store
